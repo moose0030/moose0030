@@ -44,5 +44,5 @@ Merged contribution graph across my GitHub accounts —
 
 <img src="graphs/2020.svg" alt="2020 combined contribution graph" />
 
-<sub>Last refreshed 2026-12-16</sub>
+<sub>Last refreshed 2026-12-20</sub>
 <!-- contributions:end -->

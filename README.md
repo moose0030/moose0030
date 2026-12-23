@@ -46,3 +46,7 @@ Merged contribution graph across my GitHub accounts —
 
 <sub>Last refreshed 2026-12-20</sub>
 <!-- contributions:end -->
+
+## Games
+
+🎲 [Tusk - A Fiasco Playset by MattPreston](https://mattpreston.itch.io/tusk) on itch.io

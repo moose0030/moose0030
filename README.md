@@ -49,4 +49,4 @@ Merged contribution graph across my GitHub accounts —
 
 ## Games
 
-🎲 [Tusk - A Fiasco Playset by MattPreston](https://mattpreston.itch.io/tusk) on itch.io
+<a href="https://mattpreston.itch.io/tusk"><img src="images/tusk.svg" width="552" alt="Tusk - A Fiasco Playset by MattPreston, on itch.io" /></a>

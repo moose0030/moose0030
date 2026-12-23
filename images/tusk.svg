@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="167" viewBox="0 0 552 167" role="img" aria-labelledby="t" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Tusk - A Fiasco Playset by MattPreston, on itch.io</title>
+  <defs><clipPath id="c"><rect width="552" height="167" rx="8"/></clipPath></defs>
+  <g clip-path="url(#c)">
+    <rect width="552" height="167" fill="#1f2328"/>
+    <rect width="150" height="167" fill="#8c2f2b"/>
+    <path d="M34 34 C36 92 68 128 122 126 C88 112 66 82 62 30 Z" fill="#f4ead2"/>
+    <path d="M34 34 L62 30 L63 43 L35 48 Z" fill="#d3b878"/>
+  </g>
+  <rect x=".5" y=".5" width="551" height="166" rx="7.5" fill="none" stroke="#7d8590" stroke-opacity=".5"/>
+  <text x="174" y="54" font-size="30" font-weight="700" fill="#ffffff">Tusk</text>
+  <text x="174" y="80" font-size="16" fill="#d1d7e0">A Fiasco Playset</text>
+  <text x="174" y="101" font-size="13" fill="#9ea7b3">by MattPreston</text>
+  <rect x="174" y="116" width="134" height="32" rx="4" fill="#c93a40"/>
+  <text x="241" y="137" font-size="14" font-weight="600" text-anchor="middle" fill="#ffffff">View on itch.io</text>
+</svg>

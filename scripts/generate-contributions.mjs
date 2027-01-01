@@ -54,7 +54,9 @@ if (merged.size === 0) {
 
 // Renders a GitHub-style heatmap for dates in [from, to] (YYYY-MM-DD strings).
 // Cells outside the range are left blank so calendar years align correctly.
-function renderGraph({ from, to, caption }) {
+// `gridTo` (default: `to`) extends the grid with empty cells for days that
+// haven't happened yet, so the current year is always drawn full width.
+function renderGraph({ from, to, gridTo = to, caption }) {
   const rangeTotal = [...merged.entries()]
     .filter(([date]) => date >= from && date <= to)
     .reduce((sum, [, count]) => sum + count, 0);
@@ -68,7 +70,7 @@ function renderGraph({ from, to, caption }) {
   };
 
   const fromDate = new Date(`${from}T00:00:00Z`);
-  const toDate = new Date(`${to}T00:00:00Z`);
+  const toDate = new Date(`${gridTo}T00:00:00Z`);
   const start = new Date(fromDate);
   start.setUTCDate(start.getUTCDate() - start.getUTCDay()); // snap to Sunday
 
@@ -121,6 +123,10 @@ function renderGraph({ from, to, caption }) {
     const x = LEFT + colIndex * STEP;
     for (const cell of cells) {
       const y = TOP + cell.row * STEP;
+      if (cell.date > to) {
+        svg += `<rect class="c0" x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2"/>\n`;
+        continue;
+      }
       svg += `<rect class="c${levelFor(cell.count)}" x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2"><title>${cell.count} contribution${cell.count === 1 ? "" : "s"} on ${esc(cell.date)}</title></rect>\n`;
     }
   }
@@ -160,6 +166,7 @@ for (let year = currentYear; year >= firstYear; year--) {
   const { svg } = renderGraph({
     from: `${year}-01-01`,
     to,
+    gridTo: `${year}-12-31`,
     caption: `${total.toLocaleString("en-US")} contributions in ${year}`,
   });
   writeFileSync(join(graphsDir, `${year}.svg`), svg);
